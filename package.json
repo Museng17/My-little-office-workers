@@ -1,0 +1,35 @@
+{
+  "name": "my-little-office-workers",
+  "version": "1.0.0",
+  "description": "나의 작은 사무실 일꾼들 — AI 에이전트 팀이 회의하고 보고 영상을 제작합니다",
+  "repository": {},
+  "license": "MIT",
+  "dependencies": {
+    "edge-tts-universal": "^1.4.0",
+    "music-metadata": "^11.12.3",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "tailwindcss": "4.0.0"
+  },
+  "peerDependencies": {
+    "@remotion/cli": "^4.0.438",
+    "@remotion/tailwind-v4": "^4.0.438",
+    "remotion": "^4.0.438"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "9.19.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render MeetingVideo out/meeting.mp4",
+    "generate-tts": "npx tsx scripts/generate-tts.ts"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}

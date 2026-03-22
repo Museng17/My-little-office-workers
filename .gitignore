@@ -1,0 +1,18 @@
+node_modules/
+out/
+.DS_Store
+
+# Generated files
+public/audio/*.mp3
+src/data/meeting.json
+src/data/test-*.json
+videos/
+meetings/
+plan.md
+
+# OS
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
