@@ -1,4 +1,4 @@
-# My Little Office Workers
+# My Little Office Workers (MEOW)
 
 > 나의 작은 사무실 일꾼들 — AI 에이전트 팀이 당신의 직원처럼 일합니다.
 
@@ -20,10 +20,17 @@ Plan 작성 → 에이전트 소집 → 팀 회의 → 회의록 → 보고 영�
 
 ## 설치
 
-### 1. 이 레포 클론
+### 1. 클론 + 심링크
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/My-little-office-workers ~/.claude/skills/my-little-office-workers
+git clone https://github.com/Museng17/My-little-office-workers ~/Projects/My-little-office-workers
+ln -s ~/Projects/My-little-office-workers ~/.claude/skills/my-little-office-workers
+```
+
+또는 skills 디렉토리에 직접 클론:
+
+```bash
+git clone https://github.com/Museng17/My-little-office-workers ~/.claude/skills/my-little-office-workers
 ```
 
 ### 2. 에이전트 설치
@@ -67,7 +74,7 @@ Claude Code에서 슬래시 커맨드로 실행합니다:
 1. **자동 연속 진행 (추천!)** - 회의부터 보고영상까지 끊김 없이 자동 진행
 2. **단계별 승인** - 각 단계마다 승인 후 다음 단계 진행
 
-## 보고 영상 미리보기
+## 보고 영상
 
 보고 영상은 다음과 같은 구성으로 자동 생성됩니다:
 
@@ -78,14 +85,14 @@ Claude Code에서 슬래시 커맨드로 실행합니다:
 - **액션아이템** - 담당자별 할 일 목록
 - **종료** - 결정/액션 건수 요약
 
-## 영상 출력 사양
+### 출력 사양
 
 | 항목 | 값 |
 |------|-----|
 | 해상도 | 1920x1080 (Full HD) |
 | FPS | 30 |
 | 포맷 | MP4 |
-| TTS | Edge TTS 한국어 |
+| TTS | Edge TTS 한국어 (1.2배속) |
 
 ## 요구사항
 
@@ -101,12 +108,15 @@ my-little-office-workers/
 ├── SKILL.md              # 스킬 정의 (메인 파이프라인)
 ├── package.json          # 의존성
 ├── remotion.config.ts    # Remotion 설정
+├── meetings/             # 회의록 저장 (gitignore)
 ├── scripts/
 │   └── generate-tts.ts   # TTS 음성 생성
 ├── src/
 │   ├── MeetingVideo.tsx   # 메인 영상 컴포지션
 │   ├── Root.tsx           # Remotion 엔트리포인트
 │   ├── types.ts           # 데이터 타입
+│   ├── data/
+│   │   └── meeting.json   # 회의 데이터 (gitignore)
 │   ├── components/
 │   │   └── Presenter.tsx  # 캐릭터 컴포넌트
 │   └── scenes/
