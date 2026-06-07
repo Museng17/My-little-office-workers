@@ -1,6 +1,7 @@
 node_modules/
 out/
 .DS_Store
+.env
 
 # Generated files
 public/audio/*.mp3
